@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Blog 4 &mdash; Adolfo Zapata</title>
-  <meta name="description" content="[One-sentence summary of this post.]" />
+  <meta name="description" content="Final reflection on CSC 426: Open Source Software Engineering." />
 
   <link rel="stylesheet" href="../styles.css" />
 </head>
@@ -29,31 +29,35 @@
       <article class="wrap post">
         <p class="post-back"><a href="./">&larr; Back to all posts</a></p>
 
-        <h1>BP04: Open Source Reflection</h1>
-        <p class="meta">[December 3, 2026]</p>
-
+        <h1>BP04: Final Reflection</h1>
+        <p class="meta">December 3, 2026</p>
+        <h2>Looking Back At My Work</h2>
         <p>
-          [Introduction: what this post is about and why it matters to you.]
+          When I started, I thought open source software engineering would mostly be about writing code and learning Git workflows. By the end of the term, I saw that writing the code is only part of the work. Getting a project running, talking with teammates,figuring out edgecases, and helping each other finish tasks mattered just as much.
         </p>
-
-        <h2>[Main Topic]</h2>
+        <h2>Part 1: Wins, Frustrations, and My Biggest Lesson</h2>
         <p>
-          [Your main discussion: what you learned, your experience, and specific examples.]
+          Getting BCSR set up on my machine for the first time was my biggest headache this semester. Both the getting-started README and some of the dependencies were outdated, so following the guide straight through ran into broken steps and old versions. It took a lot trial and error with the class to get unstuck. We updated and matched the dependencies needed for setup, and worked through each error until the app ran locally. That rough start showed me how fast outdated docs and old dependencies can slow down a new contributor before they even write code.
+          But it also showed me how much smoother things can go after you get that first experience, when switching over to CAS, even though the README was still outdated, I was able to get it setup a lot faster and start contributing to the repo.
         </p>
-
-        <h2>Contributions and Progress</h2>
         <p>
-          [What you worked on since the last post: issues, pull requests, and story points completed.]
+          Once BCSR was running, my best win of the semester was working on BCSR PR #157, the 8 story point Course List Upload feature. Alpha opened the PR first, and I teamed up with Alpha to push it forward and work through the fixes and review updates. Working together helped us split up the heavy review feedback and keep moving. It took a lot of back and forth with the maintainer, Imran, and getting his approval felt great. Imran's feedback pushed me to keep my code clean and meaningful and to think carefully about edge cases instead of just hoping everything works on the first try. Smaller PRs also gave me good lessons, like CAS PR #455, which started as a 1-point estimate for an auto-dismiss success message and became a 2-point task once I applied the fix across the whole application. It showed me that small fixes can go a long way and be helpful at a bigger scale. Meanwhile, BCSR PR #151 turned out to be a simple 1-point HTML fix rather than 2 points.
         </p>
-
-        <h2>Challenges</h2>
         <p>
-          [What got in the way and how you handled it.]
+          The most important thing I learned personally this semester is that steady, small sessions and direct communication help me get much more done than waiting for a huge block of free time. Earlier in the term, I sometimes fell behind on reviewing PRs or even putting it work on my issues/PRs and had to play catch-up. But after creating my plan from BP03, I follwed it and I started putting in more regular coding time even if I only moved a task forward a little bit at a time, and I talked directly with Imran whenever I needed clear answers. I really like working in a group and collaborating, and seeing our work get approved and merged made the effort feel worth it.
         </p>
-
-        <h2>Conclusion</h2>
+        <h2>Part 2: Sprints, Retrospectives, and Open Source Responsibility</h2>
         <p>
-          [Your main takeaway and what you plan to do next.]
+          Putting together our group's retrospective slides, I got a clear picture of how we actually worked. As of November 16, our team had taken on 77 story points across 26 issues and 22 PRs, with 12 PRs merged, 15 PR reviews given, and 5 issues created across 4 repos. Out of those 77 story points, 25 points were merged while 52 points were still open or in review, and our average time from opening a PR to merging was about 13.5 days. Some PRs also waited a long time for a first teammate review, and I was slow on reviews at times too.
+        </p>
+        <p>
+          Most of our story point estimates were pretty close, and when scope shifted, we could see why. Building the slides helped our whole group see where we stood and make a plan to finish strong. After the retrospective, we changed the way we worked by helping each other out more, checking in more often, and focusing on getting PRs across the finish line.
+        </p>
+        <p>
+          Going forward, I want to carry forward honest retrospectives, pairing up on overlapping issues, shorter and more frequent coding sessions, and quick check-ins with teammates and maintainers. I want to leave behind letting PRs sit waiting on slow reviews and trying to cram massive changes into one giant PR when smaller pieces are easier to review.
+        </p>
+        <p>
+          These habits tie straight into open source maintenance and sustainability. Students, faculty, and staff who rely on campus tools like BCSR and CAS need software that keeps working smoothly over time. A project stays healthy when people keep setup steps current, review code on time, keep changes small and clear, and plan for edge cases. Our job as developers is to leave BCSR and CAS in good shape so the people using them do not have to deal with broken features or bugs.
         </p>
       </article>
     </section>
